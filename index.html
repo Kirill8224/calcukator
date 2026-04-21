@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>калькулятор</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div>
+        <input class="number1" type="number" placeholder="введите 1 число" required>
+        <input class="oper" list="oper" type="text" placeholder="выберите оператор" required>
+        <datalist id="oper">
+            <option value="➕">➕</option>
+            <option value="➖">➖</option>
+            <option value="✖️">✖️ </option>
+            <option value="➗">➗</option>
+            <option value="^">^</option>
+        </datalist>
+        <input class="number2" type="number" placeholder="введите 2 число" required>
+        <button class="resbut">=</button required>
+        <p class="res"></p>
+    </div>
+
+</body>
+</html>
